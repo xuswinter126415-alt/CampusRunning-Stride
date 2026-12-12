@@ -1,0 +1,17 @@
+CampusRunning v3.1.2 步幅范围版
+
+在解压后的目录打开终端，运行以下两行。
+
+    python -m pip install -r requirements.txt
+    python -m flask --app app:create_app run
+
+浏览器打开 http://127.0.0.1:5000，在参数区填写最小和最大步幅（厘米）。
+例如填 90 和 100。请启用轨迹并选择 FIT 格式。两项都留空时按原算法生成。
+若当前配速无法生成指定范围内的步幅，页面会提示放宽范围或调整配速。
+
+命令行也可以使用 --stride-range-cm MIN MAX，例如：
+
+    python main.py single --date 2026-11-07 --distance 2 --pace 6 --stride-range-cm 90 100
+
+本包提供可本地运行的网页版和命令行源码，内置默认轨迹和 easy_run 模板。
+项目原始许可见 LICENSE。

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+build/
+dist/
+output/
+*.log
+*.fit
+*.tcx
+config/amap_key.json
